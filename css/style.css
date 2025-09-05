@@ -1,0 +1,461 @@
+/* Start Variables */
+:root {
+    --main-background-color :#F7F7F7;
+    --main-color-white: #fff;
+    --main-color-black: #000;
+    --main-color-p: #748182;
+}
+/* End Variables */
+
+/* Start Globe */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+body {
+    font-family: "Poppins", "sans-serif";
+}
+h1,h2,h3,h4,h5,h6 {
+    font-family: "Montserrat", "sans-serif";
+}
+a {
+    text-decoration: none;
+}
+.title-section {
+    text-align: center;
+    padding-block: 50px;
+    font-size: 2.5rem;
+    color: #343434;
+    font-weight: 900;
+    position: relative;
+}
+.title-section::after {
+    content: "";
+    width: 220px;
+    border-bottom: 4px dotted rgba(188, 143, 143, 0.096);
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.buton-bg {
+    color: var(--main-background-color);
+    background-color: rgb(28, 28, 28);
+    font-size: 14px;
+    margin-right: 10px;
+}
+.buton-bg:hover {
+    background-color: transparent;
+    border: 1px solid var(--main-color-black);
+    color: var(--main-color-black);
+}
+/* End Globe */
+
+/* Start Nav */
+nav {
+    box-shadow: 0px 30px 50px rgba(0, 0, 0, 0.05);
+    background-color: var(--main-color-white);
+}
+.navbar-brand,
+.nav-link ,
+.navbar-toggler i {
+    color: var(--main-color-black) !important;
+}
+nav .nav-item {
+    padding:  10px;
+    text-align: center !important;
+}
+nav .active {
+    border-bottom: 2px solid var(--main-color-black) !important;
+    font-weight: bold;
+}
+@media (max-width: 767px) {
+    nav .container .navbar-collapse {
+        background-color: var(--main-color-white);
+    }
+    .nav-link {
+        color: var(--main-color-black) !important;
+    }
+    nav .active {
+        border-color: transparent !important;
+    }
+}
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 transparent;
+}
+/* End Nav */
+
+/* Start Header */
+header {
+    background-image: linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('../images/bg.jpg');
+    background-size: cover;
+    background-position: center center;
+}
+header p {
+    font-size: 50px;
+    font-weight: 800;
+}
+header h1 {
+    font-size: 60px;
+}
+@media (max-width: 767px) {
+    header h1 {
+        font-size: 30px;
+    }
+}
+header h1::after {
+    content: "";
+    animation: header-animation 10s infinite alternate;
+}
+@keyframes header-animation {
+    0%  {content: " |";}
+    2%  {content: " L|";}
+    4%  {content: " La|";}
+    6%  {content: " Lar|";}
+    8% {content: " Larr|";}
+    10% {content: " Larry |";}
+    12% {content: " Larry D|";}
+    14% {content: " Larry Da|";}
+    16% {content: " Larry Dan|";}
+    18% {content: " Larry Dani|";}
+    20% {content: " Larry Danie|";}
+    22% {content: " Larry Daniel|";}
+    24% {content: " Larry Daniels";}
+    26% {content: " Larry Daniels|";}
+    28% {content: " Larry Danie|";}
+    30% {content: " Larry Dan|";}
+    32% {content: " Larry D|";}
+    34% {content: " Larry|";}
+    36% {content: " Lar|";}
+    38% {content: " La|";}
+    40% {content: " L|";}
+    42% {content: " D|";}
+    44% {content: " ";}
+    46% {content: " |";}
+    48% {content: " De|";}
+    50% {content: " Dev|";}
+    52% {content: " Deve|";}
+    54% {content: " Devel|";}
+    56% {content: " Develo|";}
+    58% {content: " Develop|";}
+    60% {content: " Develope";}
+    62% {content: " Develope|";}
+    64% {content: " Develo|";}
+    66% {content: " Deve|";}
+    68% {content: " De|";}
+    70% {content: " ";}
+    72% {content: " |";}
+    74% {content: " D|";}
+    76% {content: " De|";}
+    78% {content: " Des|";}
+    80% {content: " Desi|";}
+    82% {content: " Desig|";}
+    84% {content: " Design|";}
+    86% {content: " Designe|";}
+    88% {content: " Designer";}
+    90% {content: " Designer|";}
+    92% {content: " Design|";}
+    94% {content: " Desi|";}
+    96% {content: " De|";}
+    98% {content: " ";}
+    100% {content: " |";}
+}
+header .socials span {
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    background-color: rgba(0, 0, 0, .3);
+    border-radius: 50%;
+    margin-inline: 5px;
+}
+header .socials span i {
+    color: var(--main-color-white);
+    font-size: 14px;
+}
+/* End Header */
+
+/* Start About */
+.about .img-about img {
+    width: 90%;
+}
+.about .content-about h2 {
+    color: #343434;
+    font-weight: 800;
+    font-size: 30px;
+}
+@media (max-width: 991px) {
+    .about .content-about h2 {
+        margin-top: 50px;
+    }
+}
+.about .name-work {
+    color: #999;
+    font-size: 14px;
+}
+.about .content-about p {
+    color: var(--main-color-p);
+}
+.about .skills .item {
+    background-color: var(--main-background-color);
+    margin-block: 30px;
+    border-radius: 6px;
+}
+.about .skills .item .skills-progress {
+    background-color: #1C1C1C;
+    border-radius: 6px;
+    position: relative;
+}
+.about .skills .item .skills-progress h6 {
+    color: var(--main-color-white);
+    font-size: 14px;
+    padding: 5px 5px 5px 10px;
+}
+.about .skills .item .skills-progress span {
+    color: var(--main-color-white);
+    position: absolute;
+    right: 10px;
+    top: 0;
+}
+.about .buton {
+    border: 1px solid var(--main-color-black);
+    font-size: 14px;
+}
+.about .buton:hover {
+    background-color: rgb(28, 28, 28);
+    color: var(--main-color-white);
+}
+/* End About */
+
+/* Start Services */
+.services {
+    background-color: var(--main-background-color);
+}
+.services .item .icon {
+    display: inline-block;
+    background-color: var(--main-background-color);
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    line-height: 80px;
+    transition: all .5s;
+}
+.services .item:hover .icon{
+    background-color: var(--main-color-black);
+    color: var(--main-color-white);
+}
+.services .item p {
+    color: var(--main-color-p);
+}
+/* End Services */
+
+/* Start Porfolio */
+.portfolio .box-portfolio {
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+}
+.portfolio .nav-tabs .nav-link.active {
+    border-bottom: 2px solid var(--main-color-black);
+}
+.portfolio .nav-tabs {
+    border: none;
+}
+.portfolio .nav-tabs .nav-link {
+    color: #222;
+    font-weight: 700;
+    border: none;
+}
+.portfolio .content-portfolio {
+    position: absolute;
+    top: 100%;
+    left: 2%;
+    background-color: var(--main-color-white);
+    width: 96%;
+    height: 96%;
+    border-radius: 6px;
+    transition: top .5s;
+}
+.portfolio .box-portfolio:hover .content-portfolio {
+    top: 2%;
+}
+.portfolio .content-portfolio .text {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+}
+.portfolio .content-portfolio .icon span {
+    background-color: var(--main-color-black);
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 50%;
+    transition: all .5s;
+    margin: 5px;
+}
+.portfolio .content-portfolio .icon span:hover {
+    background-color: transparent;
+    border: 1px solid var(--main-color-black);
+}
+.portfolio .content-portfolio .icon span i {
+    transition: color .5s;
+}
+.portfolio .content-portfolio .icon span:hover i {
+    color: var(--main-color-black) !important;
+}
+/* End Porfolio */
+
+/* Start Testimonials */
+.testimonials {
+    background-color: var(--main-background-color);
+}
+.testimonials img {
+    width: 100px;
+}
+.testimonials p {
+    color: var(--main-color-p);
+    font-size: 15px;
+}
+.carousel-indicators [data-bs-target] {
+    background-color: #869791;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+/* End Testimonials */
+
+/* Start Numbers */
+.numbers .icon i {
+    font-size: 30px;
+}
+.numbers p {
+    color: var(--main-color-p);
+    font-size: 15px;
+}
+/* End Numbers */
+
+/* Start Our Team */
+.team  {
+    background-color: var(--main-background-color);
+}
+.team .content-all {
+    border-radius: 6px;
+}
+.team .box-team {
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+}
+.team .box-team img {
+    transition: transform .5s;
+}
+.team .box-team:hover img {
+    transform: scale(1.2);
+}
+.team .box-team .icons {
+    background-color: var(--main-color-white);
+    position: absolute;
+    top: 25%;
+    left: 25%;
+    width: 50%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px 6px 0 0;
+    transition: all .6s;
+    transform: rotateY(270deg);
+    opacity: .5;
+}
+.team .content-all:hover .icons {
+    transform: rotateY(1deg);
+    top: 2%;
+    left: 2%;
+    width: 96%;
+    height: 96%;
+    opacity: 1;
+}
+.team .box-team span {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--main-color-black);
+    line-height: 55px;
+    margin: 5px;
+    transition: all .5s;
+}
+.team .box-team span:hover {
+    background-color: var(--main-color-white);
+    border: 1px solid var(--main-color-black);
+}
+.team .box-team span i {
+    color: var(--main-color-white);
+    font-size: 20px;
+    transition: color .5s;
+}
+.team .box-team span:hover i {
+    color: var(--main-color-black);
+}
+.team .footer-team {
+    background-color: #5A5A5A;
+    border-radius: 0 0 6px 6px;
+}
+/* End Our Team */
+
+/* Start Contact Us */
+.contact .container {
+    width: 60%;
+}
+@media (max-width:991px) {
+    .contact .container {
+        width: 100%;
+    }
+}
+.contact .item span {
+    background-color: rgb(244, 244, 244);
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    line-height: 70px;
+    border-radius: 50%;
+    transition: background-color .5s;
+}
+.contact .item span:hover {
+    background-color: var(--main-color-black);
+}
+.contact .item span i {
+    transition: color .5s;
+}
+.contact .item span:hover i{
+    color: var(--main-color-white);
+}
+.contact .item p {
+    color: var(--main-color-p);
+    font-size: 15px;
+}
+.contact form input ,
+.contact form textarea{
+    background-color: var(--main-background-color);
+    padding: 8px;
+    border: 1px solid transparent;
+}
+.contact form textarea,
+.contact form input:focus {
+    outline: 0;
+}
+.contact form textarea {
+    height: 172px;
+}
+/* End Contact Us */
+
+/* Start Footer */
+.footer {
+    background-color: #1C1C1C;
+}
+.footer p {
+    color: var(--main-color-p);
+    font-size: 13px;
+}
+/* End Footer */
